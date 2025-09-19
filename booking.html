@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Journal - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Travel Booking Form</h2>
+    <form action="submit.php" method="post">
+        Name: <input type="text" name="name"><br><br>
+        Password: <input type="password" name="pass"><br><br>
+        Gender: 
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+        Preferences:
+        <input type="checkbox" name="food"> Food
+        <input type="checkbox" name="guide"> Guide<br><br>
+        Select Country:
+        <select>
+            <option>Italy</option>
+            <option>Japan</option>
+            <option>Switzerland</option>
+        </select><br><br>
+        Favorite City: <input list="cities">
+        <datalist id="cities">
+            <option value="Rome">
+            <option value="Tokyo">
+        </datalist><br><br>
+        Comments: <textarea rows="4" cols="30"></textarea><br><br>
+        <input type="submit" value="Book Now">
+    </form>
+</body>
+</html>

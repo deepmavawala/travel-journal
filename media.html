@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Journal - Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Travel Videos & Audio</h2>
+    <video width="320" height="240" controls>
+        <source src="travel.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <audio controls>
+        <source src="travel-audio.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h3>Canvas Example</h3>
+    <canvas id="myCanvas" width="300" height="100" style="border:1px solid black;"></canvas>
+    <script>
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+        ctx.font = "20px Arial";
+        ctx.fillText("Welcome to Travel Journal", 10, 50);
+    </script>
+</body>
+</html>
